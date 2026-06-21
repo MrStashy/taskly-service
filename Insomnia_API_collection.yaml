@@ -1,0 +1,151 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Taskly
+meta:
+  id: wrk_48d92bd1ded84cf1b97419c9c73b8668
+  created: 1781869820704
+  modified: 1781869820704
+  description: ""
+collection:
+  - url: http://127.0.0.1:8000/api/tasks
+    name: Get All Tasks
+    meta:
+      id: req_60e22d8a46ba42b198bddbeef8ec31a4
+      created: 1781869828905
+      modified: 1782029437803
+      isPrivate: false
+      description: ""
+      sortKey: -1781869828905
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/tasks/3
+    name: Get Task By ID
+    meta:
+      id: req_4bd86c984cff428a947a2abcd8d9f7e6
+      created: 1782026482922
+      modified: 1782028191301
+      isPrivate: false
+      description: ""
+      sortKey: -1756346370174.5
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/tasks/2
+    name: Delete Task By ID
+    meta:
+      id: req_4b37dead1a1d48aeaaa18773105dfba8
+      created: 1782026836389
+      modified: 1782026927024
+      isPrivate: false
+      description: ""
+      sortKey: -1743584640809.25
+    method: DELETE
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/tasks/
+    name: Create Task
+    meta:
+      id: req_dba32299871c4023a41672c66d949c7b
+      created: 1782027977695
+      modified: 1782028156173
+      isPrivate: false
+      description: ""
+      sortKey: -1737203776126.625
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"title": "Created task",
+        	"status": "to_do",
+        	"description": "This is a new task created via API",
+        	"due_date": "2026-9-1"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/tasks/4
+    name: Update Task Status
+    meta:
+      id: req_3e8a0ff678474df0b7ee018f56bd7113
+      created: 1782028223189
+      modified: 1782028765926
+      isPrivate: false
+      description: ""
+      sortKey: -1734013343785.3125
+    method: PATCH
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"status": "to_do"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://127.0.0.1:8000/api/tasks?status=done
+    name: Get All Tasks By Status
+    meta:
+      id: req_709da712c34d4ddaaaf67c6df8bbd70f
+      created: 1782029447508
+      modified: 1782029488178
+      isPrivate: false
+      description: ""
+      sortKey: -1769108099539.75
+    method: GET
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_399327ff658b0f50bfefc42071a0a55cbdd9cad8
+    created: 1781869820710
+    modified: 1781869820710
+environments:
+  name: Base Environment
+  meta:
+    id: env_399327ff658b0f50bfefc42071a0a55cbdd9cad8
+    created: 1781869820708
+    modified: 1781869820708
+    isPrivate: false
