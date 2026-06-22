@@ -17,9 +17,9 @@ class TaskFactory extends Factory
      */
     public function definition(): array
     {
-       return [
-            'description' => fake()->sentence(12),
-            'title' => fake()->sentence(2),
+        return [
+            'description' => fake()->sentence(4),
+            'title' => fake()->sentence(1),
             'status' => fake()->randomElement(['to_do', 'in_progress', 'done']),
             'due_date' => fake()->dateTimeBetween('now', '+1 year'),
         ];
